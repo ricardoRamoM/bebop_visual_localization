@@ -1,0 +1,66 @@
+# =========================
+# ROS / Catkin
+# =========================
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Machine Learning
+# =========================
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.engine
+*.tflite
+
+# =========================
+# Datasets and recordings
+# =========================
+datasets/
+data/
+recordings/
+*.bag
+*.bag.active
+*.db3
+
+# =========================
+# Logs and temporary files
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Local configuration
+# =========================
+.env
+.env.*

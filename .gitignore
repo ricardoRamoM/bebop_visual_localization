@@ -13,6 +13,7 @@ logs/
 __pycache__/
 *.py[cod]
 *.so
+*.pyo
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
